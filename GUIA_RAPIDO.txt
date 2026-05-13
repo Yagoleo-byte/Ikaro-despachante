@@ -1,0 +1,95 @@
+📱 GUIA RÁPIDO - ÍKARO DESPACHANTE VEICULAR
+=============================================
+
+🎯 PARA COMEÇAR:
+
+1️⃣  SALVAR A LOGO:
+   - Salve a imagem da logo como "logo.png" na mesma pasta que index.html
+   - Isso será mostrado automaticamente no topo do site
+
+2️⃣  ABRIR O SITE:
+   - Duplo clique em "index.html" 
+   - Ou: Clique direito → "Abrir com" → Navegador
+
+3️⃣  TESTAR NO CELULAR:
+   - Use um emulador ou compartilhe o arquivo
+   - O site é totalmente responsivo
+
+─────────────────────────────────────────────
+
+✨ RECURSOS PRINCIPAIS:
+
+✅ Menu de Navegação Sticky (fica no topo ao rolar)
+✅ 6 Cards de Serviços com Animações
+✅ Seção "Sobre" profissional  
+✅ 3 Botões de Contato: WhatsApp, Instagram, Ligar
+✅ Mapa interativo do Google
+✅ Design em Tons de Cinza + Azul
+✅ Totalmente Responsivo (Mobile/Tablet/Desktop)
+
+─────────────────────────────────────────────
+
+🎨 CUSTOMIZAÇÕES RÁPIDAS:
+
+ADICIONAR INSTAGRAM:
+└─ Abra index.html
+└─ Procure por: https://instagram.com (linha ~260)
+└─ Substitua por: https://instagram.com/seu_usuario
+
+MUDAR CORES:
+└─ Abra styles.css
+└─ Procure por: :root (linha 7)
+└─ Modifique os valores das cores
+
+EDITAR TEXTOS:
+└─ Abra index.html
+└─ Procure pelo texto e edite diretamente
+
+─────────────────────────────────────────────
+
+📞 DADOS JÁ CONFIGURADOS:
+
+✓ Nome: ÍKARO
+✓ Endereço: R. Prof. Arnaud Cabral, 69 - Nazareth, Vitória - ES
+✓ Telefone: (27) 99203-0142
+✓ WhatsApp: Link direto funcionando
+✓ Mapa: Localização correta
+
+─────────────────────────────────────────────
+
+🚀 DICAS DE USO:
+
+• Os botões de contato abrem automaticamente:
+  - WhatsApp: abre conversação direta
+  - Instagram: leva ao seu perfil
+  - Ligar: abre o discador do celular
+
+• Menu mobile aparece automaticamente em telas pequenas
+
+• Todos os links têm animações suaves
+
+• As imagens carregam conforme você rola a página
+
+─────────────────────────────────────────────
+
+💡 PRÓXIMOS PASSOS (OPCIONAL):
+
+1. Adicionar mais imagens nos cards
+2. Criar um formulário de contato
+3. Adicionar depoimentos de clientes
+4. Publicar em um hospedador (Netlify, Vercel, etc)
+5. Registrar um domínio personalizado
+
+─────────────────────────────────────────────
+
+❓ DÚVIDAS?
+
+Verifique o README.md para:
+✓ Instruções completas
+✓ Solução de problemas
+✓ Como hospedar o site
+✓ Personalizações avançadas
+
+─────────────────────────────────────────────
+
+✅ Desenvolvido com ❤️ para Íkaro Despachante
